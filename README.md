@@ -1,4 +1,4 @@
-# full-stack-monorepo
+# Full Stack Monorepo Template
 
 A full stack monorepo project template.
 
