@@ -44,6 +44,9 @@ Default credentials (configurable via `.env`):
 ```bash
 # Start PgAdmin with Docker Compose
 docker compose --profile tools up -d
+
+# Stop PgAdmin
+docker compose --profile tools down
 ```
 
 PgAdmin is available at http://localhost:5050 (default login: `admin@full-stack-monorepo.local` / `admin`). The local database connection is pre-configured via `scripts/pgadmin-servers.json`.
@@ -59,6 +62,7 @@ cd backend && uv run alembic upgrade head
 ```bash
 # Stop and preserve volumes
 docker-compose down
+
 # Stop and delete volumes -- all data is lost
 docker-compose down -v
 ```
