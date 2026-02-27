@@ -1,0 +1,37 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Example FastAPI backend"
+readme = "README.md"
+authors = [
+    { name = "vanolucas", email = "10572472+vanolucas@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.18",
+    "anthropic>=0.52",
+    "asyncpg>=0.31",
+    "fastapi>=0.115",
+    "openai>=1.0",
+    "pydantic-settings>=2.0",
+    "pydantic>=2.0",
+    "shared-lib",
+    "sqlalchemy>=2.0",
+    "tenacity>=9.0",
+    "uvicorn>=0.34"
+]
+
+[dependency-groups]
+dev = [
+    "pytest-asyncio>=0.25",
+    "pytest>=8.0",
+    "ruff>=0.14",
+    "watchfiles>=1.0"
+]
+
+[tool.uv.sources]
+shared-lib = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.9.17,<0.10.0"]
+build-backend = "uv_build"

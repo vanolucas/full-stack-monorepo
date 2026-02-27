@@ -1,0 +1,14 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Backend DB Local",
+      "Group": "Servers",
+      "Host": "db",
+      "Port": 5432,
+      "MaintenanceDB": "backend_db",
+      "Username": "backend",
+      "SSLMode": "prefer",
+      "PassFile": "/tmp/pgpassfile"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+services:
+  db:
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+
+  pgadmin:
+    ports:
+      - "${PGADMIN_PORT:-5050}:80"

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.github/agents/)",
+      "Read(./.kilocode/)",
+      "Read(./.kilocodeignore)",
+      "Read(./.kilocodemodes)",
+      "Read(./.opencode/)",
+      "Read(./.roo/)",
+      "Read(./.rooignore)",
+      "Read(./opencode.json)"
+    ]
+  }
+}
